@@ -1,0 +1,865 @@
+{
+  "_termui_impl.Editor": {
+    "bases": [],
+    "init_kwargs": [
+      "editor",
+      "env",
+      "require_save",
+      "extension"
+    ],
+    "methods": [
+      "get_editor",
+      "edit_files",
+      "edit",
+      "edit",
+      "edit"
+    ]
+  },
+  "_termui_impl.ProgressBar": {
+    "bases": [
+      "t.Generic[V]"
+    ],
+    "init_kwargs": [
+      "iterable",
+      "length",
+      "fill_char",
+      "empty_char",
+      "bar_template",
+      "info_sep",
+      "hidden",
+      "show_eta",
+      "show_percent",
+      "show_pos",
+      "item_show_func",
+      "label",
+      "file",
+      "color",
+      "update_min_steps",
+      "width"
+    ],
+    "methods": [
+      "render_finish",
+      "pct",
+      "time_per_iteration",
+      "eta",
+      "format_eta",
+      "format_pos",
+      "format_pct",
+      "format_bar",
+      "format_progress_line",
+      "render_progress",
+      "make_step",
+      "update",
+      "finish",
+      "generator"
+    ]
+  },
+  "_textwrap.TextWrapper": {
+    "bases": [
+      "textwrap.TextWrapper"
+    ],
+    "init_kwargs": [],
+    "methods": [
+      "extra_indent",
+      "indent_only"
+    ]
+  },
+  "_utils.Sentinel": {
+    "bases": [
+      "enum.Enum"
+    ],
+    "init_kwargs": [],
+    "methods": []
+  },
+  "_winconsole.ConsoleStream": {
+    "bases": [],
+    "init_kwargs": [
+      "text_stream",
+      "byte_stream"
+    ],
+    "methods": [
+      "name",
+      "write",
+      "writelines",
+      "isatty"
+    ]
+  },
+  "core.Argument": {
+    "bases": [
+      "Parameter"
+    ],
+    "init_kwargs": [
+      "param_decls",
+      "required",
+      "help"
+    ],
+    "methods": [
+      "human_readable_name",
+      "make_metavar",
+      "get_usage_pieces",
+      "get_help_record",
+      "get_error_hint",
+      "add_to_parser"
+    ]
+  },
+  "core.Command": {
+    "bases": [],
+    "init_kwargs": [
+      "name",
+      "context_settings",
+      "callback",
+      "params",
+      "help",
+      "epilog",
+      "short_help",
+      "options_metavar",
+      "add_help_option",
+      "no_args_is_help",
+      "hidden",
+      "deprecated"
+    ],
+    "methods": [
+      "to_info_dict",
+      "get_usage",
+      "get_params",
+      "format_usage",
+      "collect_usage_pieces",
+      "get_help_option_names",
+      "get_help_option",
+      "make_parser",
+      "get_help",
+      "get_short_help_str",
+      "format_help",
+      "format_help_text",
+      "format_options",
+      "format_arguments",
+      "format_epilog",
+      "make_context",
+      "parse_args",
+      "invoke",
+      "shell_complete",
+      "main",
+      "main",
+      "main"
+    ]
+  },
+  "core.CommandCollection": {
+    "bases": [
+      "Group"
+    ],
+    "init_kwargs": [
+      "name",
+      "sources"
+    ],
+    "methods": [
+      "add_source",
+      "get_command",
+      "list_commands"
+    ]
+  },
+  "core.Context": {
+    "bases": [],
+    "init_kwargs": [
+      "command",
+      "parent",
+      "info_name",
+      "obj",
+      "auto_envvar_prefix",
+      "default_map",
+      "terminal_width",
+      "max_content_width",
+      "resilient_parsing",
+      "allow_extra_args",
+      "allow_interspersed_args",
+      "ignore_unknown_options",
+      "help_option_names",
+      "token_normalize_func",
+      "color",
+      "show_default"
+    ],
+    "methods": [
+      "protected_args",
+      "to_info_dict",
+      "scope",
+      "meta",
+      "make_formatter",
+      "with_resource",
+      "call_on_close",
+      "close",
+      "command_path",
+      "find_root",
+      "find_object",
+      "ensure_object",
+      "lookup_default",
+      "lookup_default",
+      "lookup_default",
+      "fail",
+      "abort",
+      "exit",
+      "get_usage",
+      "get_help",
+      "invoke",
+      "invoke",
+      "invoke",
+      "forward",
+      "set_parameter_source",
+      "get_parameter_source"
+    ]
+  },
+  "core.Group": {
+    "bases": [
+      "Command"
+    ],
+    "init_kwargs": [
+      "name",
+      "commands",
+      "invoke_without_command",
+      "no_args_is_help",
+      "subcommand_metavar",
+      "chain",
+      "result_callback"
+    ],
+    "methods": [
+      "to_info_dict",
+      "add_command",
+      "command",
+      "command",
+      "command",
+      "group",
+      "group",
+      "group",
+      "result_callback",
+      "get_command",
+      "list_commands",
+      "collect_usage_pieces",
+      "format_options",
+      "format_commands",
+      "parse_args",
+      "invoke",
+      "resolve_command",
+      "shell_complete"
+    ]
+  },
+  "core.Option": {
+    "bases": [
+      "Parameter"
+    ],
+    "init_kwargs": [
+      "param_decls",
+      "show_default",
+      "prompt",
+      "confirmation_prompt",
+      "prompt_required",
+      "hide_input",
+      "is_flag",
+      "flag_value",
+      "multiple",
+      "count",
+      "allow_from_autoenv",
+      "type",
+      "help",
+      "hidden",
+      "show_choices",
+      "show_envvar",
+      "deprecated"
+    ],
+    "methods": [
+      "is_bool_flag",
+      "flag_activation_value",
+      "to_info_dict",
+      "get_default",
+      "get_error_hint",
+      "add_to_parser",
+      "get_help_spec",
+      "get_help_record",
+      "get_help_extra",
+      "prompt_for_value",
+      "resolve_envvar_value",
+      "value_from_envvar",
+      "consume_value",
+      "process_value"
+    ]
+  },
+  "core.Parameter": {
+    "bases": [
+      "ABC"
+    ],
+    "init_kwargs": [
+      "param_decls",
+      "type",
+      "required",
+      "default",
+      "callback",
+      "nargs",
+      "multiple",
+      "metavar",
+      "expose_value",
+      "is_eager",
+      "envvar",
+      "shell_complete",
+      "deprecated",
+      "help"
+    ],
+    "methods": [
+      "to_info_dict",
+      "human_readable_name",
+      "make_metavar",
+      "get_default",
+      "get_default",
+      "get_default",
+      "add_to_parser",
+      "consume_value",
+      "type_cast_value",
+      "value_is_missing",
+      "process_value",
+      "resolve_envvar_value",
+      "value_from_envvar",
+      "handle_parse_result",
+      "get_help_record",
+      "get_usage_pieces",
+      "get_error_hint",
+      "shell_complete"
+    ]
+  },
+  "core.ParameterSource": {
+    "bases": [
+      "enum.IntEnum"
+    ],
+    "init_kwargs": [],
+    "methods": []
+  },
+  "exceptions.Abort": {
+    "bases": [
+      "RuntimeError"
+    ],
+    "init_kwargs": [],
+    "methods": []
+  },
+  "exceptions.BadArgumentUsage": {
+    "bases": [
+      "UsageError"
+    ],
+    "init_kwargs": [],
+    "methods": []
+  },
+  "exceptions.BadOptionUsage": {
+    "bases": [
+      "UsageError"
+    ],
+    "init_kwargs": [
+      "option_name",
+      "message",
+      "ctx"
+    ],
+    "methods": []
+  },
+  "exceptions.BadParameter": {
+    "bases": [
+      "UsageError"
+    ],
+    "init_kwargs": [
+      "message",
+      "ctx",
+      "param",
+      "param_hint"
+    ],
+    "methods": [
+      "format_message"
+    ]
+  },
+  "exceptions.ClickException": {
+    "bases": [
+      "Exception"
+    ],
+    "init_kwargs": [
+      "message"
+    ],
+    "methods": [
+      "format_message",
+      "show"
+    ]
+  },
+  "exceptions.Exit": {
+    "bases": [
+      "RuntimeError"
+    ],
+    "init_kwargs": [
+      "code"
+    ],
+    "methods": []
+  },
+  "exceptions.FileError": {
+    "bases": [
+      "ClickException"
+    ],
+    "init_kwargs": [
+      "filename",
+      "hint"
+    ],
+    "methods": [
+      "format_message"
+    ]
+  },
+  "exceptions.MissingParameter": {
+    "bases": [
+      "BadParameter"
+    ],
+    "init_kwargs": [
+      "message",
+      "ctx",
+      "param",
+      "param_hint",
+      "param_type"
+    ],
+    "methods": [
+      "format_message"
+    ]
+  },
+  "exceptions.NoArgsIsHelpError": {
+    "bases": [
+      "UsageError"
+    ],
+    "init_kwargs": [
+      "ctx"
+    ],
+    "methods": [
+      "show"
+    ]
+  },
+  "exceptions.NoSuchCommand": {
+    "bases": [
+      "UsageError"
+    ],
+    "init_kwargs": [
+      "command_name",
+      "message",
+      "possibilities",
+      "ctx"
+    ],
+    "methods": [
+      "format_message"
+    ]
+  },
+  "exceptions.NoSuchOption": {
+    "bases": [
+      "UsageError"
+    ],
+    "init_kwargs": [
+      "option_name",
+      "message",
+      "possibilities",
+      "ctx"
+    ],
+    "methods": [
+      "format_message"
+    ]
+  },
+  "exceptions.UsageError": {
+    "bases": [
+      "ClickException"
+    ],
+    "init_kwargs": [
+      "message",
+      "ctx"
+    ],
+    "methods": [
+      "show"
+    ]
+  },
+  "formatting.HelpFormatter": {
+    "bases": [],
+    "init_kwargs": [
+      "indent_increment",
+      "width",
+      "max_width"
+    ],
+    "methods": [
+      "write",
+      "indent",
+      "dedent",
+      "write_usage",
+      "write_heading",
+      "write_paragraph",
+      "write_text",
+      "write_dl",
+      "section",
+      "indentation",
+      "getvalue"
+    ]
+  },
+  "shell_completion.BashComplete": {
+    "bases": [
+      "ShellComplete"
+    ],
+    "init_kwargs": [],
+    "methods": [
+      "source",
+      "get_completion_args",
+      "format_completion"
+    ]
+  },
+  "shell_completion.CompletionItem": {
+    "bases": [
+      "t.Generic[_ValueT_co]"
+    ],
+    "init_kwargs": [
+      "value",
+      "type",
+      "help"
+    ],
+    "methods": []
+  },
+  "shell_completion.FishComplete": {
+    "bases": [
+      "ShellComplete"
+    ],
+    "init_kwargs": [],
+    "methods": [
+      "get_completion_args",
+      "format_completion"
+    ]
+  },
+  "shell_completion.PowerShellComplete": {
+    "bases": [
+      "ShellComplete"
+    ],
+    "init_kwargs": [],
+    "methods": [
+      "get_completion_args",
+      "format_completion"
+    ]
+  },
+  "shell_completion.ShellComplete": {
+    "bases": [],
+    "init_kwargs": [
+      "cli",
+      "ctx_args",
+      "prog_name",
+      "complete_var"
+    ],
+    "methods": [
+      "func_name",
+      "source_vars",
+      "source",
+      "get_completion_args",
+      "get_completions",
+      "format_completion",
+      "complete"
+    ]
+  },
+  "shell_completion.ZshComplete": {
+    "bases": [
+      "ShellComplete"
+    ],
+    "init_kwargs": [],
+    "methods": [
+      "get_completion_args",
+      "format_completion"
+    ]
+  },
+  "testing.BytesIOCopy": {
+    "bases": [
+      "io.BytesIO"
+    ],
+    "init_kwargs": [
+      "copy_to"
+    ],
+    "methods": [
+      "flush",
+      "write"
+    ]
+  },
+  "testing.CliRunner": {
+    "bases": [],
+    "init_kwargs": [
+      "charset",
+      "env",
+      "echo_stdin",
+      "catch_exceptions",
+      "capture"
+    ],
+    "methods": [
+      "get_default_prog_name",
+      "make_env",
+      "isolation",
+      "invoke",
+      "isolated_filesystem"
+    ]
+  },
+  "testing.EchoingStdin": {
+    "bases": [],
+    "init_kwargs": [
+      "input",
+      "output"
+    ],
+    "methods": [
+      "read",
+      "read1",
+      "readline",
+      "readlines"
+    ]
+  },
+  "testing.Result": {
+    "bases": [],
+    "init_kwargs": [
+      "runner",
+      "stdout_bytes",
+      "stderr_bytes",
+      "output_bytes",
+      "return_value",
+      "exit_code",
+      "exception",
+      "exc_info"
+    ],
+    "methods": [
+      "output",
+      "stdout",
+      "stderr"
+    ]
+  },
+  "testing.StreamMixer": {
+    "bases": [],
+    "init_kwargs": [],
+    "methods": []
+  },
+  "types.BoolParamType": {
+    "bases": [
+      "ParamType[bool]"
+    ],
+    "init_kwargs": [],
+    "methods": [
+      "str_to_bool",
+      "convert"
+    ]
+  },
+  "types.Choice": {
+    "bases": [
+      "ParamType[_ValueT_co]",
+      "t.Generic[_ValueT_co]"
+    ],
+    "init_kwargs": [
+      "choices",
+      "case_sensitive"
+    ],
+    "methods": [
+      "to_info_dict",
+      "normalize_choice",
+      "get_metavar",
+      "get_missing_message",
+      "convert",
+      "get_invalid_choice_message",
+      "shell_complete"
+    ]
+  },
+  "types.CompositeParamType": {
+    "bases": [
+      "ParamType[_ValueT_co]"
+    ],
+    "init_kwargs": [],
+    "methods": [
+      "arity"
+    ]
+  },
+  "types.DateTime": {
+    "bases": [
+      "ParamType[datetime]"
+    ],
+    "init_kwargs": [
+      "formats"
+    ],
+    "methods": [
+      "to_info_dict",
+      "get_metavar",
+      "convert"
+    ]
+  },
+  "types.DateTimeInfoDict": {
+    "bases": [
+      "ParamTypeInfoDict"
+    ],
+    "init_kwargs": [],
+    "methods": []
+  },
+  "types.File": {
+    "bases": [
+      "ParamType[t.IO[t.Any]]"
+    ],
+    "init_kwargs": [
+      "mode",
+      "encoding",
+      "errors",
+      "lazy",
+      "atomic"
+    ],
+    "methods": [
+      "to_info_dict",
+      "resolve_lazy_flag",
+      "convert",
+      "shell_complete"
+    ]
+  },
+  "types.FileInfoDict": {
+    "bases": [
+      "ParamTypeInfoDict"
+    ],
+    "init_kwargs": [],
+    "methods": []
+  },
+  "types.FloatParamType": {
+    "bases": [
+      "_NumberParamTypeBase[t.SupportsFloat | t.SupportsIndex, float]"
+    ],
+    "init_kwargs": [],
+    "methods": []
+  },
+  "types.FloatRange": {
+    "bases": [
+      "_NumberRangeBase[float, float]",
+      "FloatParamType"
+    ],
+    "init_kwargs": [
+      "min",
+      "max",
+      "min_open",
+      "max_open",
+      "clamp"
+    ],
+    "methods": []
+  },
+  "types.FuncParamType": {
+    "bases": [
+      "ParamType[_ValueT_co]",
+      "t.Generic[_ValueT_contra, _ValueT_co]"
+    ],
+    "init_kwargs": [
+      "func"
+    ],
+    "methods": [
+      "to_info_dict",
+      "convert"
+    ]
+  },
+  "types.IntParamType": {
+    "bases": [
+      "_NumberParamTypeBase[t.SupportsInt | t.SupportsIndex, int]"
+    ],
+    "init_kwargs": [],
+    "methods": []
+  },
+  "types.IntRange": {
+    "bases": [
+      "_NumberRangeBase[int, int]",
+      "IntParamType"
+    ],
+    "init_kwargs": [],
+    "methods": []
+  },
+  "types.OptionHelpExtra": {
+    "bases": [
+      "t.TypedDict"
+    ],
+    "init_kwargs": [],
+    "methods": []
+  },
+  "types.ParamType": {
+    "bases": [
+      "t.Generic[_ValueT_co, _InputT_contra]",
+      "abc.ABC"
+    ],
+    "init_kwargs": [],
+    "methods": [
+      "to_info_dict",
+      "get_metavar",
+      "get_missing_message",
+      "convert",
+      "split_envvar_value",
+      "fail",
+      "shell_complete"
+    ]
+  },
+  "types.ParamTypeInfoDict": {
+    "bases": [
+      "t.TypedDict"
+    ],
+    "init_kwargs": [],
+    "methods": []
+  },
+  "types.Path": {
+    "bases": [
+      "ParamType[_PathT_co, str | os.PathLike[str]]",
+      "t.Generic[_PathT_co]"
+    ],
+    "init_kwargs": [
+      "exists",
+      "file_okay",
+      "dir_okay",
+      "writable",
+      "readable",
+      "resolve_path",
+      "allow_dash",
+      "path_type",
+      "executable"
+    ],
+    "methods": [
+      "to_info_dict",
+      "coerce_path_result",
+      "convert",
+      "shell_complete"
+    ]
+  },
+  "types.PathInfoDict": {
+    "bases": [
+      "ParamTypeInfoDict"
+    ],
+    "init_kwargs": [],
+    "methods": []
+  },
+  "types.StringParamType": {
+    "bases": [
+      "ParamType[str]"
+    ],
+    "init_kwargs": [],
+    "methods": [
+      "convert"
+    ]
+  },
+  "types.Tuple": {
+    "bases": [
+      "CompositeParamType[tuple[t.Any, ...]]"
+    ],
+    "init_kwargs": [
+      "types"
+    ],
+    "methods": [
+      "to_info_dict",
+      "name",
+      "arity",
+      "convert"
+    ]
+  },
+  "types.TupleInfoDict": {
+    "bases": [
+      "ParamTypeInfoDict"
+    ],
+    "init_kwargs": [],
+    "methods": []
+  },
+  "types.UUIDParameterType": {
+    "bases": [
+      "ParamType[uuid.UUID]"
+    ],
+    "init_kwargs": [],
+    "methods": [
+      "convert"
+    ]
+  },
+  "types.UnprocessedParamType": {
+    "bases": [
+      "ParamType[t.Any]"
+    ],
+    "init_kwargs": [],
+    "methods": [
+      "convert"
+    ]
+  }
+}

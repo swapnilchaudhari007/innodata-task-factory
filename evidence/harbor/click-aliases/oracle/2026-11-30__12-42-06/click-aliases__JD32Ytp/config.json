@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "/home/claude/innodata-task-factory/tasks/click-aliases"
+    },
+    "trial_name": "click-aliases__JD32Ytp",
+    "trials_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-aliases/oracle/2026-11-30__12-42-06",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "eb2f6263-4bcb-4bf7-a0e9-24d89d8cb8b6"
+}

@@ -1,0 +1,29 @@
+{
+  "reward": 0.0,
+  "fail_to_pass": {
+    "total": 15,
+    "passed": 0,
+    "failing": [
+      "tests/test_feature_conflicts.py::test_attribute_defaults_to_empty_tuple",
+      "tests/test_feature_conflicts.py::test_attribute_is_tuple",
+      "tests/test_feature_conflicts.py::test_both_given_fails",
+      "tests/test_feature_conflicts.py::test_callback_not_invoked_on_conflict",
+      "tests/test_feature_conflicts.py::test_conflict_with_argument",
+      "tests/test_feature_conflicts.py::test_default_map_does_not_count_as_explicit",
+      "tests/test_feature_conflicts.py::test_defaults_do_not_conflict",
+      "tests/test_feature_conflicts.py::test_environment_counts_as_explicit",
+      "tests/test_feature_conflicts.py::test_first_declared_conflict_reported",
+      "tests/test_feature_conflicts.py::test_one_side_ok",
+      "tests/test_feature_conflicts.py::test_order_on_command_line_does_not_matter",
+      "tests/test_feature_conflicts.py::test_self_reference_is_ignored",
+      "tests/test_feature_conflicts.py::test_string_is_single_name",
+      "tests/test_feature_conflicts.py::test_unknown_names_are_ignored",
+      "tests/test_feature_conflicts.py::test_works_in_subcommand"
+    ]
+  },
+  "pass_to_pass": {
+    "total": 2434,
+    "failed": 0,
+    "failing": []
+  }
+}

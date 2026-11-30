@@ -1,0 +1,17 @@
+{
+    "jobs_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-help-groups/nop",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "/home/claude/innodata-task-factory/tasks/click-help-groups"
+        }
+    ]
+}

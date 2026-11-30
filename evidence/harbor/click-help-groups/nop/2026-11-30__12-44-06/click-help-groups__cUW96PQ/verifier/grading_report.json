@@ -1,0 +1,25 @@
+{
+  "reward": 0.0,
+  "fail_to_pass": {
+    "total": 11,
+    "passed": 0,
+    "failing": [
+      "tests/test_feature_help_groups.py::test_default_none",
+      "tests/test_feature_help_groups.py::test_empty_group_rejected[   ]",
+      "tests/test_feature_help_groups.py::test_empty_group_rejected[]",
+      "tests/test_feature_help_groups.py::test_group_named_options_merges_into_default",
+      "tests/test_feature_help_groups.py::test_group_sections_before_commands",
+      "tests/test_feature_help_groups.py::test_grouped_sections_contents_in_declaration_order",
+      "tests/test_feature_help_groups.py::test_help_text_rendered_in_group",
+      "tests/test_feature_help_groups.py::test_hidden_only_group_omitted",
+      "tests/test_feature_help_groups.py::test_parsing_unaffected",
+      "tests/test_feature_help_groups.py::test_section_order",
+      "tests/test_feature_help_groups.py::test_ungrouped_in_default_section"
+    ]
+  },
+  "pass_to_pass": {
+    "total": 2435,
+    "failed": 0,
+    "failing": []
+  }
+}

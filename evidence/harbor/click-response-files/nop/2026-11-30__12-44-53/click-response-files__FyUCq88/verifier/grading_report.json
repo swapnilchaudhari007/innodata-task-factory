@@ -1,0 +1,30 @@
+{
+  "reward": 0.0,
+  "fail_to_pass": {
+    "total": 16,
+    "passed": 0,
+    "failing": [
+      "tests/test_feature_response_files.py::test_bare_prefix_not_expanded",
+      "tests/test_feature_response_files.py::test_basic_expansion",
+      "tests/test_feature_response_files.py::test_comments_blank_lines_and_whitespace",
+      "tests/test_feature_response_files.py::test_custom_prefix",
+      "tests/test_feature_response_files.py::test_default_is_disabled",
+      "tests/test_feature_response_files.py::test_disabled_leaves_token_untouched",
+      "tests/test_feature_response_files.py::test_double_dash_stops_expansion",
+      "tests/test_feature_response_files.py::test_empty_prefix_rejected",
+      "tests/test_feature_response_files.py::test_expand_method_disabled_returns_copy",
+      "tests/test_feature_response_files.py::test_expand_method_keeps_double_dash_token",
+      "tests/test_feature_response_files.py::test_expand_response_files_method",
+      "tests/test_feature_response_files.py::test_group_expands_subcommand_args",
+      "tests/test_feature_response_files.py::test_missing_file_is_usage_error",
+      "tests/test_feature_response_files.py::test_nested_relative_to_including_file",
+      "tests/test_feature_response_files.py::test_position_is_preserved",
+      "tests/test_feature_response_files.py::test_recursion_detected"
+    ]
+  },
+  "pass_to_pass": {
+    "total": 2434,
+    "failed": 0,
+    "failing": []
+  }
+}

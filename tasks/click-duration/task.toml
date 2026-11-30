@@ -1,0 +1,48 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "innodata/click-duration"
+version = "1.0.0"
+description = "Add a click.Duration parameter type"
+authors = []
+keywords = ["click", "python", "feature-development", "new-param-type"]
+
+[metadata]
+repo = "pallets/click"
+repo_url = "https://github.com/pallets/click.git"
+base_commit = "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+base_ref = "8.5.1"
+language = "python"
+test_runner = "pytest"
+repo_license = "BSD-3-Clause"
+task_license = "BSD-3-Clause"
+task_type = "feature"
+category = "new-param-type"
+extension_point = "click.types.ParamType"
+behaviour = "Parses human-friendly duration strings (1h30m, 500ms, 2d) into datetime.timedelta with ordered-unit grammar and inclusive bounds."
+difficulty = "medium"
+touched_symbols = ["click.__init__", "click.types.Duration.__init__", "click.types.Duration.__repr__", "click.types.Duration._parse", "click.types.Duration.convert", "click.types.Duration.get_metavar"]
+fail_to_pass_count = 31
+pass_to_pass_count = 2434
+generator = "taskfactory"
+
+[verifier]
+timeout_sec = 900.0
+environment_mode = "shared"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 1200.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

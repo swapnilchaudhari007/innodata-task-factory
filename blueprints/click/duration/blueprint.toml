@@ -1,0 +1,8 @@
+id = "duration"
+title = "Add a click.Duration parameter type"
+category = "new-param-type"
+extension_point = "click.types.ParamType"
+behaviour = "Parses human-friendly duration strings (1h30m, 500ms, 2d) into datetime.timedelta with ordered-unit grammar and inclusive bounds."
+touched_symbols = ["click.types.Duration", "click.__init__"]
+must_not_exist = ["class Duration", "from .types import Duration"]
+difficulty = "medium"

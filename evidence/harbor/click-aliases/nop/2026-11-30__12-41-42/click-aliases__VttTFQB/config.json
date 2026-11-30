@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "/home/claude/innodata-task-factory/tasks/click-aliases"
+    },
+    "trial_name": "click-aliases__VttTFQB",
+    "trials_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-aliases/nop/2026-11-30__12-41-42",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "0cf3a7de-d2ad-4df7-997e-5804da7b1204"
+}

@@ -1,0 +1,17 @@
+{
+  "identical": true,
+  "run1": {
+    "click-aliases": "768df45bef2a3287351c664ec657fc6f53dceb7158fb910c633f72df67d2841f",
+    "click-conflicts": "3c3dcda46b7a35ea86b6961d872fc46394ee3c5685bb0c85a6856a81e06a6069",
+    "click-duration": "c5ff5f392fcc2c176a1c6024716119f98211704de65a02a61328821aeea3dc1f",
+    "click-help-groups": "ba797a67fd693eb299b9ba81d8bb868f7e6f0884ae04e2076e5f93ecef1437f0",
+    "click-response-files": "3f419779659fa769b135e7b51fe03e70895c0c420ecfe4630440d9ef1fb1f725"
+  },
+  "run2": {
+    "click-aliases": "768df45bef2a3287351c664ec657fc6f53dceb7158fb910c633f72df67d2841f",
+    "click-conflicts": "3c3dcda46b7a35ea86b6961d872fc46394ee3c5685bb0c85a6856a81e06a6069",
+    "click-duration": "c5ff5f392fcc2c176a1c6024716119f98211704de65a02a61328821aeea3dc1f",
+    "click-help-groups": "ba797a67fd693eb299b9ba81d8bb868f7e6f0884ae04e2076e5f93ecef1437f0",
+    "click-response-files": "3f419779659fa769b135e7b51fe03e70895c0c420ecfe4630440d9ef1fb1f725"
+  }
+}

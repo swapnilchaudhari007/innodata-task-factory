@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "/home/claude/innodata-task-factory/tasks/click-help-groups"
+    },
+    "trial_name": "click-help-groups__cUW96PQ",
+    "trials_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-help-groups/nop/2026-11-30__12-44-06",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "709c416c-442c-4292-bb6a-3634f9618119"
+}

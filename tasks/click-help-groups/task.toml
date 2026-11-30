@@ -1,0 +1,48 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "innodata/click-help-groups"
+version = "1.0.0"
+description = "Grouped option sections in --help output"
+authors = []
+keywords = ["click", "python", "feature-development", "help-rendering"]
+
+[metadata]
+repo = "pallets/click"
+repo_url = "https://github.com/pallets/click.git"
+base_commit = "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+base_ref = "8.5.1"
+language = "python"
+test_runner = "pytest"
+repo_license = "BSD-3-Clause"
+task_license = "BSD-3-Clause"
+task_type = "feature"
+category = "help-rendering"
+extension_point = "click.core.Command.format_options / click.core.Option"
+behaviour = "Options declare a help_group and --help renders one titled section per group after the default Options section."
+difficulty = "easy-medium"
+touched_symbols = ["click.core.Command.format_options", "click.core.Option.__init__"]
+fail_to_pass_count = 11
+pass_to_pass_count = 2435
+generator = "taskfactory"
+
+[verifier]
+timeout_sec = 900.0
+environment_mode = "shared"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 1200.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

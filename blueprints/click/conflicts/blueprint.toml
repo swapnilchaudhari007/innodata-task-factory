@@ -1,0 +1,8 @@
+id = "conflicts"
+title = "Mutually exclusive options via Option(conflicts_with=...)"
+category = "cross-parameter-validation"
+extension_point = "click.core.Command.parse_args / click.core.Option"
+behaviour = "Rejects invocations where two explicitly supplied parameters are declared as conflicting; defaults and default_map never conflict."
+touched_symbols = ["click.core.Option.__init__", "click.core.Command.parse_args"]
+must_not_exist = ["conflicts_with"]
+difficulty = "medium"

@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "/home/claude/innodata-task-factory/tasks/click-response-files"
+    },
+    "trial_name": "click-response-files__FyUCq88",
+    "trials_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-response-files/nop/2026-11-30__12-44-53",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "bb63e3f9-bb88-482a-8dc3-87f2fc9f2d58"
+}

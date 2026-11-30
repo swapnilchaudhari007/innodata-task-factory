@@ -1,0 +1,24 @@
+[project]
+name = "innodata-task-factory"
+version = "1.0.0"
+description = "Coding Task Factory: generates validated Harbor 0.25 feature tasks from pallets/click"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "Swapnil Dinkar Chaudhari"}]
+dependencies = []
+
+[project.optional-dependencies]
+validate = ["harbor==0.25.*"]
+
+[project.scripts]
+taskfactory = "taskfactory.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["taskfactory"]
+
+[tool.setuptools.package-data]
+taskfactory = ["templates/*"]

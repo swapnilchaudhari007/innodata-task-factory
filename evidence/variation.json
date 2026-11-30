@@ -1,0 +1,112 @@
+{
+  "all_distinct": true,
+  "categories": {
+    "click-aliases": "command-dispatch",
+    "click-conflicts": "cross-parameter-validation",
+    "click-duration": "new-param-type",
+    "click-help-groups": "help-rendering",
+    "click-response-files": "argv-preprocessing"
+  },
+  "max": {
+    "code": 0.041,
+    "instruction": 0.374,
+    "symbols": 0.333
+  },
+  "pairs": [
+    {
+      "a": "click-aliases",
+      "b": "click-conflicts",
+      "code": 0.0,
+      "distinct": true,
+      "instruction": 0.338,
+      "same_category": false,
+      "symbols": 0.0
+    },
+    {
+      "a": "click-aliases",
+      "b": "click-duration",
+      "code": 0.017,
+      "distinct": true,
+      "instruction": 0.138,
+      "same_category": false,
+      "symbols": 0.0
+    },
+    {
+      "a": "click-aliases",
+      "b": "click-help-groups",
+      "code": 0.014,
+      "distinct": true,
+      "instruction": 0.278,
+      "same_category": false,
+      "symbols": 0.0
+    },
+    {
+      "a": "click-aliases",
+      "b": "click-response-files",
+      "code": 0.011,
+      "distinct": true,
+      "instruction": 0.286,
+      "same_category": false,
+      "symbols": 0.0
+    },
+    {
+      "a": "click-conflicts",
+      "b": "click-duration",
+      "code": 0.0,
+      "distinct": true,
+      "instruction": 0.246,
+      "same_category": false,
+      "symbols": 0.0
+    },
+    {
+      "a": "click-conflicts",
+      "b": "click-help-groups",
+      "code": 0.02,
+      "distinct": true,
+      "instruction": 0.374,
+      "same_category": false,
+      "symbols": 0.0
+    },
+    {
+      "a": "click-conflicts",
+      "b": "click-response-files",
+      "code": 0.041,
+      "distinct": true,
+      "instruction": 0.341,
+      "same_category": false,
+      "symbols": 0.333
+    },
+    {
+      "a": "click-duration",
+      "b": "click-help-groups",
+      "code": 0.01,
+      "distinct": true,
+      "instruction": 0.145,
+      "same_category": false,
+      "symbols": 0.0
+    },
+    {
+      "a": "click-duration",
+      "b": "click-response-files",
+      "code": 0.008,
+      "distinct": true,
+      "instruction": 0.193,
+      "same_category": false,
+      "symbols": 0.0
+    },
+    {
+      "a": "click-help-groups",
+      "b": "click-response-files",
+      "code": 0.028,
+      "distinct": true,
+      "instruction": 0.226,
+      "same_category": false,
+      "symbols": 0.0
+    }
+  ],
+  "thresholds": {
+    "code": 0.3,
+    "instruction": 0.85,
+    "symbols": 0.5
+  }
+}

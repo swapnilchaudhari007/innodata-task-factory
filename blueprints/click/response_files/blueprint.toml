@@ -1,0 +1,8 @@
+id = "response_files"
+title = "Response-file argument expansion (@args.txt)"
+category = "argv-preprocessing"
+extension_point = "click.core.Command.parse_args"
+behaviour = "Expands prefixed file references into arguments before parsing, with comments, nesting relative to the including file, cycle detection and '--' termination."
+touched_symbols = ["click.core.Command.__init__", "click.core.Command.expand_response_files", "click.core.Command.parse_args"]
+must_not_exist = ["response_file_prefix", "expand_response_files"]
+difficulty = "hard"

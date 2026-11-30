@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "/home/claude/innodata-task-factory/tasks/click-conflicts"
+    },
+    "trial_name": "click-conflicts__sekuWZ8",
+    "trials_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-conflicts/nop/2026-11-30__12-42-30",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "ea88580e-976e-4c5b-9cb9-ec1dcd1aee84"
+}

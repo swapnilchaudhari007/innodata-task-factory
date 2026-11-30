@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "/home/claude/innodata-task-factory/tasks/click-duration"
+    },
+    "trial_name": "click-duration__t4wp5Nk",
+    "trials_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-duration/oracle/2026-11-30__12-43-42",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "79a72b48-81ae-4ca3-b74b-da9aef687696"
+}

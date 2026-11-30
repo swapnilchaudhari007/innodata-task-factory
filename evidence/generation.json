@@ -1,0 +1,116 @@
+{
+  "accepted": 5,
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "base_ref": "8.5.1",
+  "baseline_failed": 0,
+  "baseline_passed": 2434,
+  "environment_image": "taskfactory/click:cf19179e8e2f",
+  "rejected": 0,
+  "repo": "pallets/click",
+  "seconds": 66.2,
+  "tasks": [
+    {
+      "blueprint": "aliases",
+      "ok": true,
+      "reasons": [],
+      "seconds": 12.3,
+      "stats": {
+        "f2p": 18,
+        "feature_tests_passing_at_base": [],
+        "p2p": 2434,
+        "patch_lines_added": 72,
+        "reference_applied_with": "apply --whitespace=nowarn",
+        "touched_symbols": [
+          "click.core.Command.__init__",
+          "click.core.Group._check_alias_conflicts",
+          "click.core.Group._resolve_alias",
+          "click.core.Group.add_command",
+          "click.core.Group.format_commands",
+          "click.core.Group.get_command",
+          "click.core.Group.resolve_command"
+        ]
+      },
+      "task_dir": "tasks/click-aliases"
+    },
+    {
+      "blueprint": "conflicts",
+      "ok": true,
+      "reasons": [],
+      "seconds": 13.2,
+      "stats": {
+        "f2p": 15,
+        "feature_tests_passing_at_base": [],
+        "p2p": 2434,
+        "patch_lines_added": 42,
+        "reference_applied_with": "apply --whitespace=nowarn",
+        "touched_symbols": [
+          "click.core.Command._check_conflicting_options",
+          "click.core.Command.parse_args",
+          "click.core.Option.__init__"
+        ]
+      },
+      "task_dir": "tasks/click-conflicts"
+    },
+    {
+      "blueprint": "duration",
+      "ok": true,
+      "reasons": [],
+      "seconds": 13.6,
+      "stats": {
+        "f2p": 31,
+        "feature_tests_passing_at_base": [],
+        "p2p": 2434,
+        "patch_lines_added": 115,
+        "reference_applied_with": "apply --whitespace=nowarn",
+        "touched_symbols": [
+          "click.__init__",
+          "click.types.Duration.__init__",
+          "click.types.Duration.__repr__",
+          "click.types.Duration._parse",
+          "click.types.Duration.convert",
+          "click.types.Duration.get_metavar"
+        ]
+      },
+      "task_dir": "tasks/click-duration"
+    },
+    {
+      "blueprint": "help_groups",
+      "ok": true,
+      "reasons": [],
+      "seconds": 14.3,
+      "stats": {
+        "f2p": 11,
+        "feature_tests_passing_at_base": [
+          "tests/test_feature_help_groups.py::test_no_groups_output_unchanged"
+        ],
+        "p2p": 2435,
+        "patch_lines_added": 35,
+        "reference_applied_with": "apply --whitespace=nowarn",
+        "touched_symbols": [
+          "click.core.Command.format_options",
+          "click.core.Option.__init__"
+        ]
+      },
+      "task_dir": "tasks/click-help-groups"
+    },
+    {
+      "blueprint": "response_files",
+      "ok": true,
+      "reasons": [],
+      "seconds": 12.7,
+      "stats": {
+        "f2p": 16,
+        "feature_tests_passing_at_base": [],
+        "p2p": 2434,
+        "patch_lines_added": 73,
+        "reference_applied_with": "apply --whitespace=nowarn",
+        "touched_symbols": [
+          "click.core.Command.__init__",
+          "click.core.Command.expand_response_files.expand",
+          "click.core.Command.parse_args"
+        ]
+      },
+      "task_dir": "tasks/click-response-files"
+    }
+  ]
+}

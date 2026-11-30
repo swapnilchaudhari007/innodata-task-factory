@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "/home/claude/innodata-task-factory/tasks/click-conflicts"
+    },
+    "trial_name": "click-conflicts__R3YWgRh",
+    "trials_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-conflicts/oracle/2026-11-30__12-42-55",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "b1bf4050-3443-4b6f-b71d-3129cbe849b6"
+}

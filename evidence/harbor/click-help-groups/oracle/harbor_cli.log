@@ -1,0 +1,21 @@
+  1/1 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0:00:18 0:00:00
+adhoc • oracle
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│      1 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │     1 │
+└────────┴───────┘
+
+Job Info
+Total runtime: 18s
+Results written to /home/claude/innodata-task-factory/evidence/harbor/click-help-groups/oracle/2026-11-30__12-44-30/result.json
+Inspect results by running `harbor view /home/claude/innodata-task-factory/evidence/harbor/click-help-groups/oracle`
+Share results by running `harbor upload 
+/home/claude/innodata-task-factory/evidence/harbor/click-help-groups/oracle/2026-11-30__12-44-30`
+

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Coding Task Factory — Solution Deck</title>
+<style>
+@page { size: 1280px 720px; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "DejaVu Sans", Helvetica, Arial, sans-serif; color: #1f2933; }
+.s { width: 1280px; height: 720px; padding: 56px 72px; position: relative; page-break-after: always; overflow: hidden; background: #fff; }
+.s:last-child { page-break-after: auto; }
+.bar { position: absolute; left: 0; top: 0; width: 100%; height: 10px; background: linear-gradient(90deg,#0070C0 0 70%,#DC8435 70% 100%); }
+.foot { position: absolute; bottom: 26px; left: 72px; right: 72px; font-size: 13px; color: #8a96a3; display: flex; justify-content: space-between; }
+.eyebrow { font-size: 15px; letter-spacing: .14em; text-transform: uppercase; color: #0070C0; font-weight: 700; margin-bottom: 10px; }
+h1 { font-size: 46px; line-height: 1.12; color: #0b1b2b; margin-bottom: 18px; }
+h2 { font-size: 34px; color: #0b1b2b; margin-bottom: 26px; }
+p, li { font-size: 20px; line-height: 1.5; }
+ul { padding-left: 24px; } li { margin-bottom: 8px; }
+.muted { color: #52606d; }
+.kpis { display: grid; grid-template-columns: repeat(4,1fr); gap: 18px; margin-top: 30px; }
+.kpi { border: 1px solid #e4e7eb; border-radius: 12px; padding: 18px 20px; background: #f8fafc; }
+.kpi b { display: block; font-size: 38px; color: #0070C0; }
+.kpi span { font-size: 15px; color: #52606d; }
+table { border-collapse: collapse; width: 100%; font-size: 17px; }
+th { text-align: left; background: #0b1b2b; color: #fff; padding: 9px 12px; font-weight: 600; }
+td { padding: 8px 12px; border-bottom: 1px solid #e4e7eb; vertical-align: top; }
+tr:nth-child(even) td { background: #f8fafc; }
+.ok { color: #0a7d3b; font-weight: 700; }
+code { font-family: "DejaVu Sans Mono", monospace; font-size: .92em; background: #eef2f6; padding: 1px 5px; border-radius: 4px; }
+.flow { display: flex; align-items: stretch; gap: 10px; margin: 6px 0 22px; }
+.box { flex: 1; border: 2px solid #0070C0; border-radius: 10px; padding: 12px; font-size: 15px; line-height: 1.35; background: #f4f9fd; }
+.box b { display: block; color: #0070C0; font-size: 16px; margin-bottom: 4px; }
+.box.o { border-color: #DC8435; background: #fdf6f0; } .box.o b { color: #DC8435; }
+.arrow { display: flex; align-items: center; font-size: 26px; color: #8a96a3; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+pre { font-family: "DejaVu Sans Mono", monospace; font-size: 15px; background: #0b1b2b; color: #e6edf3; padding: 18px 20px; border-radius: 10px; line-height: 1.45; }
+.tag { display: inline-block; background: #DC8435; color: #fff; padding: 3px 10px; border-radius: 6px; font-size: 14px; font-weight: 700; }
+.big { font-size: 22px; }
+</style></head><body>
+
+<section class="s"><div class="bar"></div>
+  <div style="margin-top:90px">
+    <div class="eyebrow">Innodata AI Hackathon 2026 · Track 1 · Coding Task Factory</div>
+    <h1>A factory that turns a real repository<br>into validated AI coding benchmarks</h1>
+    <p class="muted big">pallets/click @ 8.5.1 (<code>cf19179e8e2f…</code>) → 5 Harbor 0.25 feature tasks,<br>each proven with the nop/oracle matrix, mutation testing and variation analysis.</p>
+    <div class="kpis">
+      <div class="kpi"><b>5 / 5</b><span>tasks valid: nop 0.0, oracle 1.0</span></div>
+      <div class="kpi"><b>94.5%</b><span>mutation score of hidden tests (121/128)</span></div>
+      <div class="kpi"><b>2,434</b><span>regression tests guarding every task</span></div>
+      <div class="kpi"><b>100%</b><span>byte-identical across independent runs</span></div>
+    </div>
+    <p style="margin-top:40px" class="big"><b>Swapnil Dinkar Chaudhari</b> · Senior Software Developer · Solo entry</p>
+  </div>
+  <div class="foot"><span>github.com/Swapnilchaudhari007/innodata-task-factory</span><span>1</span></div>
+</section>
+
+<section class="s"><div class="bar"></div>
+  <div class="eyebrow">The problem</div>
+  <h2>Good coding benchmarks are slow to make — and easy to get wrong</h2>
+  <div class="cols">
+    <div><ul>
+      <li>Hand-made tasks don't scale and drift from the real codebase.</li>
+      <li>Weak hidden tests reward wrong solutions; leaky tests reward guessing.</li>
+      <li>Five rewordings of one feature are one task, not five.</li>
+      <li>A task that can't be re-built at a pinned commit can't be trusted.</li>
+    </ul></div>
+    <div>
+      <p class="big"><b>Approach:</b> separate <i>what to ask</i> from <i>everything else</i>.</p>
+      <ul style="margin-top:12px">
+        <li>A compact <b>feature blueprint</b> states the requirement, a reference patch and hidden tests.</li>
+        <li>The <b>factory</b> derives, runs and verifies everything else — it never trusts the blueprint's claims.</li>
+        <li>Every gate is automatic; failures reject the blueprint with a reason.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Coding Task Factory</span><span>2</span></div>
+</section>
+
+<section class="s"><div class="bar"></div>
+  <div class="eyebrow">Architecture</div>
+  <h2 style="font-size:28px">One command: <code>python -m taskfactory all --repo click --ref 8.5.1</code></h2>
+  <div class="flow">
+    <div class="box"><b>1 · Resolve</b>tag → 40-char commit; render Dockerfile (official python:3.12-slim, exact commit)</div><div class="arrow">→</div>
+    <div class="box"><b>2 · Baseline gate</b>full existing suite must be green in the task image</div><div class="arrow">→</div>
+    <div class="box"><b>3 · Novelty</b>AST/marker scan: feature must not exist upstream</div><div class="arrow">→</div>
+    <div class="box"><b>4 · Rebase</b>reference patch via git apply → 3-way merge</div>
+  </div>
+  <div class="flow">
+    <div class="box"><b>5 · Before / after</b>suite run twice in Docker, <code>--network none</code></div><div class="arrow">→</div>
+    <div class="box"><b>6 · Derive</b>fail_to_pass &amp; pass_to_pass; reject regressions</div><div class="arrow">→</div>
+    <div class="box"><b>7 · Package</b>instruction, env, solution, tests, task.toml</div><div class="arrow">→</div>
+    <div class="box o"><b>8 · Prove</b>Harbor nop/oracle · mutation · variation · determinism</div>
+  </div>
+  <p class="muted">Pipeline: Python stdlib only (cli, profiles, repo, analyzer, builder, environment, validate, mutation, variation, report). Tasks run on Click's own language, deps and pytest.</p>
+  <div class="foot"><span>Coding Task Factory</span><span>3</span></div>
+</section>
+
+<section class="s"><div class="bar"></div>
+  <div class="eyebrow">Sample outputs</div>
+  <h2>Five tasks, five different extension points</h2>
+  <table>
+    <tr><th>Task</th><th>What the agent must build</th><th>Category</th><th>F2P</th></tr>
+    <tr><td><code>click-duration</code></td><td><code>click.Duration</code>: <code>1h30m</code>, <code>500ms</code>, <code>1.5h</code> → timedelta; ordered units, inclusive bounds</td><td>new param type</td><td>31</td></tr>
+    <tr><td><code>click-conflicts</code></td><td><code>Option(conflicts_with=…)</code>; only CLI/env sources conflict, not defaults</td><td>cross-parameter validation</td><td>15</td></tr>
+    <tr><td><code>click-aliases</code></td><td>subcommand aliases: dispatch, canonical names, help listing, registration conflicts</td><td>command dispatch</td><td>18</td></tr>
+    <tr><td><code>click-response-files</code></td><td><code>@args.txt</code>: comments, nesting relative to file, cycle detection, <code>--</code></td><td>argv pre-processing</td><td>16</td></tr>
+    <tr><td><code>click-help-groups</code></td><td><code>Option(help_group=…)</code>: titled help sections in declaration order</td><td>help rendering</td><td>11</td></tr>
+  </table>
+  <p class="muted" style="margin-top:18px">Each instruction is a precise contract (API, rules, exact messages) so hidden tests are fair. Every task also carries ≈2,434 pass_to_pass regression tests.</p>
+  <div class="foot"><span>Coding Task Factory</span><span>4</span></div>
+</section>
+
+<section class="s"><div class="bar"></div>
+  <div class="eyebrow">Validity · 25% Accuracy &amp; Validation</div>
+  <h2>Harbor validation matrix: 10 / 10 runs as expected</h2>
+  <table>
+    <tr><th>Task</th><th>nop reward</th><th>oracle reward</th><th>F2P passed (nop → oracle)</th><th>P2P failures</th><th>Result</th></tr>
+    <tr><td><code>click-aliases</code></td><td>0.0</td><td>1.0</td><td>0/18 → 18/18</td><td>0 / 0</td><td class="ok">PASS</td></tr>
+    <tr><td><code>click-conflicts</code></td><td>0.0</td><td>1.0</td><td>0/15 → 15/15</td><td>0 / 0</td><td class="ok">PASS</td></tr>
+    <tr><td><code>click-duration</code></td><td>0.0</td><td>1.0</td><td>0/31 → 31/31</td><td>0 / 0</td><td class="ok">PASS</td></tr>
+    <tr><td><code>click-help-groups</code></td><td>0.0</td><td>1.0</td><td>0/11 → 11/11</td><td>0 / 0</td><td class="ok">PASS</td></tr>
+    <tr><td><code>click-response-files</code></td><td>0.0</td><td>1.0</td><td>0/16 → 16/16</td><td>0 / 0</td><td class="ok">PASS</td></tr>
+  </table>
+  <div class="cols" style="margin-top:22px">
+    <pre>harbor run -p tasks/click-duration -a nop \
+  -k 1 -o out/nop --no-delete -y      # 0.0
+harbor run -p tasks/click-duration -a oracle \
+  -k 1 -o out/oracle --no-delete -y   # 1.0</pre>
+    <p>Grading = participant-guide rule: any regression fails → 0.0, else share of passing feature tests. The same <code>grade.py</code> derives F2P/P2P and grades, so they can never disagree.</p>
+  </div>
+  <div class="foot"><span>Coding Task Factory</span><span>5</span></div>
+</section>
+
+<section class="s"><div class="bar"></div>
+  <div class="eyebrow">Test strength</div>
+  <h2>Mutation testing: do the hidden tests catch broken code?</h2>
+  <div class="cols">
+    <div>
+      <table>
+        <tr><th>Task</th><th>Killed / valid</th><th>Score</th></tr>
+        <tr><td>aliases</td><td>28 / 30</td><td>93%</td></tr>
+        <tr><td>conflicts</td><td>18 / 20</td><td>90%</td></tr>
+        <tr><td>duration</td><td>26 / 27</td><td>96%</td></tr>
+        <tr><td>help-groups</td><td>17 / 17</td><td>100%</td></tr>
+        <tr><td>response-files</td><td>32 / 34</td><td>94%</td></tr>
+        <tr><td><b>Total</b></td><td><b>121 / 128</b></td><td><b>94.5%</b></td></tr>
+      </table>
+    </div>
+    <div>
+      <ul>
+        <li>Mutants injected into the lines the reference adds: operator &amp; boolean flips, <code>not</code> removal, constant tweaks, statement deletion.</li>
+        <li>Non-compiling mutants are discarded, not counted.</li>
+        <li><b>Feedback loop:</b> first run 89.8% exposed 3 real test gaps → blueprints fixed → 94.5%.</li>
+        <li>All 7 survivors reviewed by hand: equivalent mutants (documented in <code>MUTANT_REVIEW.md</code>).</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Coding Task Factory</span><span>6</span></div>
+</section>
+
+<section class="s"><div class="bar"></div>
+  <div class="eyebrow">Meaningful variation · repeatability</div>
+  <h2>Measured, not claimed</h2>
+  <div class="cols">
+    <div>
+      <p class="big"><b>Variation gate</b> (every pair of tasks)</p>
+      <table style="margin-top:10px">
+        <tr><th>Metric</th><th>Max observed</th><th>Gate</th></tr>
+        <tr><td>Same behaviour category</td><td>never</td><td>must differ</td></tr>
+        <tr><td>Touched-symbol overlap</td><td>0.33</td><td>≤ 0.5</td></tr>
+        <tr><td>Added-code overlap</td><td>0.04</td><td>≤ 0.3</td></tr>
+        <tr><td>Instruction similarity</td><td>0.37</td><td>≤ 0.85</td></tr>
+      </table>
+    </div>
+    <div>
+      <p class="big"><b>Repeatability</b></p>
+      <ul style="margin-top:10px">
+        <li>Two independent runs → <b>byte-identical</b> packages (SHA-256 per task).</li>
+        <li>Same blueprints re-targeted to <b>8.5.0</b>: 5/5 accepted, 2 rebased via 3-way merge, all re-validated with Harbor.</li>
+        <li>Full end-to-end run ≈ 6 min on 2 cores; generation ≈ 1 min.</li>
+        <li>Tests run with <code>--network none</code>; no credentials, no external services.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Coding Task Factory</span><span>7</span></div>
+</section>
+
+<section class="s"><div class="bar"></div>
+  <div class="eyebrow">Practical impact · extensibility</div>
+  <h2>Built to keep producing tasks</h2>
+  <div class="cols">
+    <div><ul>
+      <li><b>New feature</b> → add a 4-file blueprint, run <code>generate --only id</code>; every gate runs.</li>
+      <li><b>New commit</b> → <code>--ref &lt;tag|sha&gt;</code>; patches rebase automatically or are rejected with a reason.</li>
+      <li><b>New repo</b> → add a <code>RepoProfile</code> (image, install, test runner).</li>
+      <li><b>More ideas</b> → <code>taskfactory draft</code> (experimental) feeds an LLM the AST inventory + an example; drafts face the same gates.</li>
+    </ul></div>
+    <div>
+      <p class="big"><b>Declared tools &amp; models</b></p>
+      <ul style="margin-top:10px">
+        <li>Python 3.13 stdlib, Git, Docker, Harbor 0.25.0, pytest 9.2.0.</li>
+        <li>No model runs during sample generation (deterministic).</li>
+        <li>Blueprints authored with AI assistance (Anthropic Claude) and verified by the automated gates.</li>
+      </ul>
+      <p style="margin-top:22px"><span class="tag">Evidence</span> <code>evidence/VALIDATION_REPORT.md</code> · JSON for generation, validation, mutation, variation, determinism · Harbor trial logs</p>
+    </div>
+  </div>
+  <div class="foot"><span>github.com/Swapnilchaudhari007/innodata-task-factory</span><span>8</span></div>
+</section>
+</body></html>

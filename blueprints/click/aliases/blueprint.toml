@@ -1,0 +1,8 @@
+id = "aliases"
+title = "Subcommand aliases for click groups"
+category = "command-dispatch"
+extension_point = "click.core.Group (add_command / get_command / resolve_command / format_commands)"
+behaviour = "Commands declare aliases; groups dispatch on aliases, report canonical names, list aliases in help and reject conflicting registrations."
+touched_symbols = ["click.core.Command.__init__", "click.core.Group.add_command", "click.core.Group.get_command", "click.core.Group.resolve_command", "click.core.Group.format_commands"]
+must_not_exist = ["aliases"]
+difficulty = "medium-hard"

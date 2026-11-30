@@ -1,0 +1,1613 @@
+{
+  "tasks": [
+    {
+      "killed": 28,
+      "mutants_total": 40,
+      "mutants_valid": 30,
+      "results": [
+        {
+          "file": "src/click/core.py",
+          "id": "m000",
+          "line": 1050,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        aliases: cabc.Sequence[str] = (),",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m001",
+          "line": 1082,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            aliases = (aliases,)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m002",
+          "line": 1086,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        self.aliases: tuple[str, ...] = tuple(aliases)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m003",
+          "line": 1819,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        self._check_alias_conflicts(name, cmd)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m004",
+          "line": 1823,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        others = {",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m005",
+          "line": 1824,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            other_name: other",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m006",
+          "line": 1825,
+          "mutated": "            for other_name, other not in self.commands.items()",
+          "op": "in->not-in",
+          "original": "            for other_name, other in self.commands.items()",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m007",
+          "line": 1825,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            for other_name, other in self.commands.items()",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m008",
+          "line": 1826,
+          "mutated": "            if other_name == name",
+          "op": "ne->eq",
+          "original": "            if other_name != name",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m009",
+          "line": 1826,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            if other_name != name",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m010",
+          "line": 1829,
+          "mutated": "        for other_name, other not in others.items():",
+          "op": "in->not-in",
+          "original": "        for other_name, other in others.items():",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m011",
+          "line": 1830,
+          "mutated": "            if name not in other.aliases:",
+          "op": "in->not-in",
+          "original": "            if name in other.aliases:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m012",
+          "line": 1836,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        seen: set[str] = set()",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m013",
+          "line": 1838,
+          "mutated": "        for alias not in cmd.aliases:",
+          "op": "in->not-in",
+          "original": "        for alias in cmd.aliases:",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m014",
+          "line": 1839,
+          "mutated": "            if alias != name or alias in seen:",
+          "op": "eq->ne",
+          "original": "            if alias == name or alias in seen:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m015",
+          "line": 1839,
+          "mutated": "            if alias == name and alias in seen:",
+          "op": "or->and",
+          "original": "            if alias == name or alias in seen:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m016",
+          "line": 1839,
+          "mutated": "            if alias == name or alias not in seen:",
+          "op": "in->not-in",
+          "original": "            if alias == name or alias in seen:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m017",
+          "line": 1844,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            seen.add(alias)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m018",
+          "line": 1846,
+          "mutated": "            for other_name, other not in others.items():",
+          "op": "in->not-in",
+          "original": "            for other_name, other in others.items():",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m019",
+          "line": 1847,
+          "mutated": "                if alias != other_name or alias in other.aliases:",
+          "op": "eq->ne",
+          "original": "                if alias == other_name or alias in other.aliases:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m020",
+          "line": 1847,
+          "mutated": "                if alias == other_name and alias in other.aliases:",
+          "op": "or->and",
+          "original": "                if alias == other_name or alias in other.aliases:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m021",
+          "line": 1847,
+          "mutated": "                if alias == other_name or alias not in other.aliases:",
+          "op": "in->not-in",
+          "original": "                if alias == other_name or alias in other.aliases:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m022",
+          "line": 1857,
+          "mutated": "        for name, cmd not in self.commands.items():",
+          "op": "in->not-in",
+          "original": "        for name, cmd in self.commands.items():",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m023",
+          "line": 1858,
+          "mutated": "            if cmd_name not in cmd.aliases:",
+          "op": "in->not-in",
+          "original": "            if cmd_name in cmd.aliases:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m024",
+          "line": 1859,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                return name",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m025",
+          "line": 1861,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        return None",
+          "status": "survived"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m026",
+          "line": 2013,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        cmd = self.commands.get(cmd_name)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m027",
+          "line": 2015,
+          "mutated": "        if cmd is not None:",
+          "op": "is->is-not",
+          "original": "        if cmd is None:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m028",
+          "line": 2016,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            name = self._resolve_alias(cmd_name)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m029",
+          "line": 2018,
+          "mutated": "            if name is None:",
+          "op": "is-not->is",
+          "original": "            if name is not None:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m030",
+          "line": 2019,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                cmd = self.commands[name]",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m031",
+          "line": 2021,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        return cmd",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m032",
+          "line": 2050,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                label = f\"{subcommand} ({', '.join(cmd.aliases)})\"",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m033",
+          "line": 2052,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                label = subcommand",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m034",
+          "line": 2054,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            commands.append((label, cmd))",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m035",
+          "line": 2176,
+          "mutated": "        if cmd is None and cmd_name not in self.commands:",
+          "op": "is-not->is",
+          "original": "        if cmd is not None and cmd_name not in self.commands:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m036",
+          "line": 2176,
+          "mutated": "        if cmd is not None or cmd_name not in self.commands:",
+          "op": "and->or",
+          "original": "        if cmd is not None and cmd_name not in self.commands:",
+          "status": "survived"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m037",
+          "line": 2177,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            canonical = self._resolve_alias(cmd_name)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m038",
+          "line": 2179,
+          "mutated": "            if canonical is None:",
+          "op": "is-not->is",
+          "original": "            if canonical is not None:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m039",
+          "line": 2180,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                cmd_name = canonical",
+          "status": "killed"
+        }
+      ],
+      "score": 0.9333,
+      "survived": 2,
+      "survivors": [
+        {
+          "file": "src/click/core.py",
+          "id": "m025",
+          "line": 1861,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        return None"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m036",
+          "line": 2176,
+          "mutated": "        if cmd is not None or cmd_name not in self.commands:",
+          "op": "and->or",
+          "original": "        if cmd is not None and cmd_name not in self.commands:"
+        }
+      ],
+      "task": "click-aliases"
+    },
+    {
+      "killed": 18,
+      "mutants_total": 27,
+      "mutants_valid": 20,
+      "results": [
+        {
+          "file": "src/click/core.py",
+          "id": "m000",
+          "line": 1377,
+          "mutated": "        if ctx.resilient_parsing:",
+          "op": "drop-not",
+          "original": "        if not ctx.resilient_parsing:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m001",
+          "line": 1378,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            self._check_conflicting_options(ctx)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m002",
+          "line": 1407,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        explicit = {ParameterSource.COMMANDLINE, ParameterSource.ENVIRONMENT}",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m003",
+          "line": 1408,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        params = self.get_params(ctx)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m004",
+          "line": 1409,
+          "mutated": "        by_name = {p.name: p for p in params if p.name is None}",
+          "op": "is-not->is",
+          "original": "        by_name = {p.name: p for p in params if p.name is not None}",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m005",
+          "line": 1409,
+          "mutated": "        by_name = {p.name: p for p not in params if p.name is not None}",
+          "op": "in->not-in",
+          "original": "        by_name = {p.name: p for p in params if p.name is not None}",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m006",
+          "line": 1409,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        by_name = {p.name: p for p in params if p.name is not None}",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m007",
+          "line": 1411,
+          "mutated": "        for param not in params:",
+          "op": "in->not-in",
+          "original": "        for param in params:",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m008",
+          "line": 1412,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            names = getattr(param, \"conflicts_with\", ())",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m009",
+          "line": 1414,
+          "mutated": "            if names or param.name is None:",
+          "op": "drop-not",
+          "original": "            if not names or param.name is None:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m010",
+          "line": 1414,
+          "mutated": "            if not names and param.name is None:",
+          "op": "or->and",
+          "original": "            if not names or param.name is None:",
+          "status": "survived"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m011",
+          "line": 1414,
+          "mutated": "            if not names or param.name is not None:",
+          "op": "is->is-not",
+          "original": "            if not names or param.name is None:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m012",
+          "line": 1415,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                continue",
+          "status": "survived"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m013",
+          "line": 1418,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                continue",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m014",
+          "line": 1420,
+          "mutated": "            for name not in names:",
+          "op": "in->not-in",
+          "original": "            for name in names:",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m015",
+          "line": 1421,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                other = by_name.get(name)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m016",
+          "line": 1423,
+          "mutated": "                if other is None and other is param:",
+          "op": "or->and",
+          "original": "                if other is None or other is param:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m017",
+          "line": 1423,
+          "mutated": "                if other is None or other is not param:",
+          "op": "is->is-not",
+          "original": "                if other is None or other is param:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m018",
+          "line": 1423,
+          "mutated": "                if other is not None or other is param:",
+          "op": "is->is-not",
+          "original": "                if other is None or other is param:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m019",
+          "line": 1424,
+          "mutated": "                    pass",
+          "op": "delete-stmt",
+          "original": "                    continue",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m020",
+          "line": 1426,
+          "mutated": "                if ctx.get_parameter_source(name) not in explicit:",
+          "op": "in->not-in",
+          "original": "                if ctx.get_parameter_source(name) in explicit:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m021",
+          "line": 1428,
+          "mutated": "                        pass",
+          "op": "delete-stmt",
+          "original": "                        _(\"{a} cannot be used together with {b}.\").format(",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m022",
+          "line": 1429,
+          "mutated": "                            pass",
+          "op": "delete-stmt",
+          "original": "                            a=param.get_error_hint(ctx), b=other.get_error_hint(ctx)",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m023",
+          "line": 1431,
+          "mutated": "                        pass",
+          "op": "delete-stmt",
+          "original": "                        ctx=ctx,",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m024",
+          "line": 3036,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        conflicts_with: cabc.Sequence[str] = (),",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m025",
+          "line": 3093,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            conflicts_with = (conflicts_with,)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m026",
+          "line": 3097,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        self.conflicts_with: tuple[str, ...] = tuple(conflicts_with)",
+          "status": "killed"
+        }
+      ],
+      "score": 0.9,
+      "survived": 2,
+      "survivors": [
+        {
+          "file": "src/click/core.py",
+          "id": "m010",
+          "line": 1414,
+          "mutated": "            if not names and param.name is None:",
+          "op": "or->and",
+          "original": "            if not names or param.name is None:"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m012",
+          "line": 1415,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                continue"
+        }
+      ],
+      "task": "click-conflicts"
+    },
+    {
+      "killed": 26,
+      "mutants_total": 40,
+      "mutants_valid": 27,
+      "results": [
+        {
+          "file": "src/click/types.py",
+          "id": "m000",
+          "line": 610,
+          "mutated": "    pass",
+          "op": "delete-stmt",
+          "original": "    name = \"duration\"",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m001",
+          "line": 612,
+          "mutated": "    pass",
+          "op": "delete-stmt",
+          "original": "    _UNITS: t.ClassVar[dict[str, timedelta]] = {",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m002",
+          "line": 621,
+          "mutated": "    pass",
+          "op": "delete-stmt",
+          "original": "    _SEGMENT: t.ClassVar[re.Pattern[str]] = re.compile(",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m003",
+          "line": 622,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        r\"(\\d+(?:\\.\\d+)?)(ms|w|d|h|m|s)\"",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m004",
+          "line": 627,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        self, min: timedelta | None = None, max: timedelta | None = None",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m005",
+          "line": 629,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        self.min = min",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m006",
+          "line": 633,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        return \"DURATION\"",
+          "status": "survived"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m007",
+          "line": 639,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        pos = 0",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m008",
+          "line": 640,
+          "mutated": "        last_index = -0",
+          "op": "minus-one",
+          "original": "        last_index = -1",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m009",
+          "line": 641,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        total = timedelta()",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m010",
+          "line": 643,
+          "mutated": "        while pos <= len(value):",
+          "op": "lt->le",
+          "original": "        while pos < len(value):",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m011",
+          "line": 646,
+          "mutated": "            if match is not None:",
+          "op": "is->is-not",
+          "original": "            if match is None:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m012",
+          "line": 647,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                return None",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m013",
+          "line": 650,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            index = self._ORDER.index(unit)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m014",
+          "line": 653,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                return None",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m015",
+          "line": 655,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            last_index = index",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m016",
+          "line": 657,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            pos = match.end()",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m017",
+          "line": 659,
+          "mutated": "        if last_index != -1:",
+          "op": "eq->ne",
+          "original": "        if last_index == -1:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m018",
+          "line": 660,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            return None",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m019",
+          "line": 662,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        return total",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m020",
+          "line": 668,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            rv = value",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m021",
+          "line": 669,
+          "mutated": "        elif isinstance(value, (int, float)) or not isinstance(value, bool):",
+          "op": "and->or",
+          "original": "        elif isinstance(value, (int, float)) and not isinstance(value, bool):",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m022",
+          "line": 670,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            rv = timedelta(seconds=value)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m023",
+          "line": 674,
+          "mutated": "            if parsed is not None:",
+          "op": "is->is-not",
+          "original": "            if parsed is None:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m024",
+          "line": 675,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                self.fail(",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m025",
+          "line": 676,
+          "mutated": "                    pass",
+          "op": "delete-stmt",
+          "original": "                    _(\"{value!r} is not a valid duration.\").format(value=value),",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m026",
+          "line": 677,
+          "mutated": "                    pass",
+          "op": "delete-stmt",
+          "original": "                    param,",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m027",
+          "line": 681,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            rv = parsed",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m028",
+          "line": 683,
+          "mutated": "        if self.min is not None and rv <= self.min:",
+          "op": "lt->le",
+          "original": "        if self.min is not None and rv < self.min:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m029",
+          "line": 683,
+          "mutated": "        if self.min is not None or rv < self.min:",
+          "op": "and->or",
+          "original": "        if self.min is not None and rv < self.min:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m030",
+          "line": 685,
+          "mutated": "                _(\"{value!r} is not shorter than the minimum of {min}.\").format(",
+          "op": "is->is-not",
+          "original": "                _(\"{value!r} is shorter than the minimum of {min}.\").format(",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m031",
+          "line": 685,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                _(\"{value!r} is shorter than the minimum of {min}.\").format(",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m032",
+          "line": 688,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                param,",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m033",
+          "line": 689,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                ctx,",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m034",
+          "line": 692,
+          "mutated": "        if self.max is not None and rv >= self.max:",
+          "op": "gt->ge",
+          "original": "        if self.max is not None and rv > self.max:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m035",
+          "line": 693,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            self.fail(",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m036",
+          "line": 694,
+          "mutated": "                _(\"{value!r} is not longer than the maximum of {max}.\").format(",
+          "op": "is->is-not",
+          "original": "                _(\"{value!r} is longer than the maximum of {max}.\").format(",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m037",
+          "line": 695,
+          "mutated": "                    pass",
+          "op": "delete-stmt",
+          "original": "                    value=value, max=self.max",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m038",
+          "line": 697,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                param,",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/types.py",
+          "id": "m039",
+          "line": 701,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        return rv",
+          "status": "killed"
+        }
+      ],
+      "score": 0.963,
+      "survived": 1,
+      "survivors": [
+        {
+          "file": "src/click/types.py",
+          "id": "m006",
+          "line": 633,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        return \"DURATION\""
+        }
+      ],
+      "task": "click-duration"
+    },
+    {
+      "killed": 17,
+      "mutants_total": 19,
+      "mutants_valid": 17,
+      "results": [
+        {
+          "file": "src/click/core.py",
+          "id": "m000",
+          "line": 1303,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        default_title = _(\"Options\")",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m001",
+          "line": 1304,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        opts: list[tuple[str, str]] = []",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m002",
+          "line": 1305,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        groups: dict[str, list[tuple[str, str]]] = {}",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m003",
+          "line": 1309,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                continue",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m004",
+          "line": 1313,
+          "mutated": "            if rv is not None:",
+          "op": "is->is-not",
+          "original": "            if rv is None:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m005",
+          "line": 1314,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                continue",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m006",
+          "line": 1316,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            group = getattr(param, \"help_group\", None)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m007",
+          "line": 1318,
+          "mutated": "            if group is None and group == default_title:",
+          "op": "or->and",
+          "original": "            if group is None or group == default_title:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m008",
+          "line": 1318,
+          "mutated": "            if group is None or group != default_title:",
+          "op": "eq->ne",
+          "original": "            if group is None or group == default_title:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m009",
+          "line": 1318,
+          "mutated": "            if group is not None or group == default_title:",
+          "op": "is->is-not",
+          "original": "            if group is None or group == default_title:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m010",
+          "line": 1321,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                groups.setdefault(group, []).append(rv)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m011",
+          "line": 1327,
+          "mutated": "        for title, records not in groups.items():",
+          "op": "in->not-in",
+          "original": "        for title, records in groups.items():",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m012",
+          "line": 1329,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                formatter.write_dl(records)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m013",
+          "line": 3025,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        help_group: str | None = None,",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m014",
+          "line": 3081,
+          "mutated": "        if help_group is None and not help_group.strip():",
+          "op": "is-not->is",
+          "original": "        if help_group is not None and not help_group.strip():",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m015",
+          "line": 3081,
+          "mutated": "        if help_group is not None and help_group.strip():",
+          "op": "drop-not",
+          "original": "        if help_group is not None and not help_group.strip():",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m016",
+          "line": 3081,
+          "mutated": "        if help_group is not None or not help_group.strip():",
+          "op": "and->or",
+          "original": "        if help_group is not None and not help_group.strip():",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m017",
+          "line": 3082,
+          "mutated": "            pass",
+          "op": "drop-raise",
+          "original": "            raise ValueError(\"'help_group' must be a non-empty string.\")",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m018",
+          "line": 3086,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        self.help_group = help_group",
+          "status": "killed"
+        }
+      ],
+      "score": 1.0,
+      "survived": 0,
+      "survivors": [],
+      "task": "click-help-groups"
+    },
+    {
+      "killed": 32,
+      "mutants_total": 40,
+      "mutants_valid": 34,
+      "results": [
+        {
+          "file": "src/click/core.py",
+          "id": "m000",
+          "line": 1050,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        response_file_prefix: str | None = None,",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m001",
+          "line": 1081,
+          "mutated": "        if response_file_prefix != \"\":",
+          "op": "eq->ne",
+          "original": "        if response_file_prefix == \"\":",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m002",
+          "line": 1082,
+          "mutated": "            pass",
+          "op": "drop-raise",
+          "original": "            raise ValueError(\"'response_file_prefix' must not be empty.\")",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m003",
+          "line": 1082,
+          "mutated": "            raise ValueError(\"'response_file_prefix' must be empty.\")",
+          "op": "drop-not",
+          "original": "            raise ValueError(\"'response_file_prefix' must not be empty.\")",
+          "status": "survived"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m004",
+          "line": 1381,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        prefix = self.response_file_prefix",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m005",
+          "line": 1383,
+          "mutated": "        if prefix is not None:",
+          "op": "is->is-not",
+          "original": "        if prefix is None:",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m006",
+          "line": 1384,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            return list(args)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m007",
+          "line": 1387,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        stopped = False",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m008",
+          "line": 1387,
+          "mutated": "        stopped = True",
+          "op": "false->true",
+          "original": "        stopped = False",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m009",
+          "line": 1390,
+          "mutated": "            pass",
+          "op": "delete-stmt",
+          "original": "            nonlocal stopped",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m010",
+          "line": 1394,
+          "mutated": "                    pass",
+          "op": "delete-stmt",
+          "original": "                    out.append(token)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m011",
+          "line": 1395,
+          "mutated": "                    pass",
+          "op": "delete-stmt",
+          "original": "                    continue",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m012",
+          "line": 1397,
+          "mutated": "                if token != \"--\":",
+          "op": "eq->ne",
+          "original": "                if token == \"--\":",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m013",
+          "line": 1398,
+          "mutated": "                    stopped = False",
+          "op": "true->false",
+          "original": "                    stopped = True",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m014",
+          "line": 1399,
+          "mutated": "                    pass",
+          "op": "delete-stmt",
+          "original": "                    out.append(token)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m015",
+          "line": 1400,
+          "mutated": "                    pass",
+          "op": "delete-stmt",
+          "original": "                    continue",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m016",
+          "line": 1402,
+          "mutated": "                if not (token.startswith(prefix) and len(token) >= len(prefix)):",
+          "op": "gt->ge",
+          "original": "                if not (token.startswith(prefix) and len(token) > len(prefix)):",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m017",
+          "line": 1402,
+          "mutated": "                if not (token.startswith(prefix) or len(token) > len(prefix)):",
+          "op": "and->or",
+          "original": "                if not (token.startswith(prefix) and len(token) > len(prefix)):",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m018",
+          "line": 1403,
+          "mutated": "                    pass",
+          "op": "delete-stmt",
+          "original": "                    out.append(token)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m019",
+          "line": 1406,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                path = token[len(prefix) :]",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m020",
+          "line": 1408,
+          "mutated": "                if base is None and not os.path.isabs(path):",
+          "op": "is-not->is",
+          "original": "                if base is not None and not os.path.isabs(path):",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m021",
+          "line": 1408,
+          "mutated": "                if base is not None and os.path.isabs(path):",
+          "op": "drop-not",
+          "original": "                if base is not None and not os.path.isabs(path):",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m022",
+          "line": 1409,
+          "mutated": "                    pass",
+          "op": "delete-stmt",
+          "original": "                    full_path = os.path.join(base, path)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m023",
+          "line": 1411,
+          "mutated": "                    pass",
+          "op": "delete-stmt",
+          "original": "                    full_path = path",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m024",
+          "line": 1413,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                real = os.path.realpath(full_path)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m025",
+          "line": 1416,
+          "mutated": "                    pass",
+          "op": "delete-stmt",
+          "original": "                    message = _(\"Response file {path!r} includes itself recursively.\")",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m026",
+          "line": 1417,
+          "mutated": "                    pass",
+          "op": "drop-raise",
+          "original": "                    raise UsageError(message.format(path=path), ctx=ctx)",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m027",
+          "line": 1421,
+          "mutated": "                        pass",
+          "op": "delete-stmt",
+          "original": "                        content = f.read()",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m028",
+          "line": 1424,
+          "mutated": "                        pass",
+          "op": "delete-stmt",
+          "original": "                        _(\"Could not read response file {path!r}: {reason}\").format(",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m029",
+          "line": 1425,
+          "mutated": "                            pass",
+          "op": "delete-stmt",
+          "original": "                            path=path, reason=e.strerror or str(e)",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m030",
+          "line": 1425,
+          "mutated": "                            path=path, reason=e.strerror and str(e)",
+          "op": "or->and",
+          "original": "                            path=path, reason=e.strerror or str(e)",
+          "status": "survived"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m031",
+          "line": 1430,
+          "mutated": "                lines = [line.strip() for line not in content.splitlines()]",
+          "op": "in->not-in",
+          "original": "                lines = [line.strip() for line in content.splitlines()]",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m032",
+          "line": 1430,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                lines = [line.strip() for line in content.splitlines()]",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m033",
+          "line": 1431,
+          "mutated": "                nested = [x for x in lines if x and x.startswith(\"#\")]",
+          "op": "drop-not",
+          "original": "                nested = [x for x in lines if x and not x.startswith(\"#\")]",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m034",
+          "line": 1431,
+          "mutated": "                nested = [x for x not in lines if x and not x.startswith(\"#\")]",
+          "op": "in->not-in",
+          "original": "                nested = [x for x in lines if x and not x.startswith(\"#\")]",
+          "status": "invalid"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m035",
+          "line": 1431,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                nested = [x for x in lines if x and not x.startswith(\"#\")]",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m036",
+          "line": 1432,
+          "mutated": "                pass",
+          "op": "delete-stmt",
+          "original": "                expand(nested, os.path.dirname(full_path), [*stack, real])",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m037",
+          "line": 1434,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        expand([make_str(a) for a in args], None, [])",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m038",
+          "line": 1435,
+          "mutated": "        pass",
+          "op": "delete-stmt",
+          "original": "        return out",
+          "status": "killed"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m039",
+          "line": 1438,
+          "mutated": "        if self.response_file_prefix is None:",
+          "op": "is-not->is",
+          "original": "        if self.response_file_prefix is not None:",
+          "status": "killed"
+        }
+      ],
+      "score": 0.9412,
+      "survived": 2,
+      "survivors": [
+        {
+          "file": "src/click/core.py",
+          "id": "m003",
+          "line": 1082,
+          "mutated": "            raise ValueError(\"'response_file_prefix' must be empty.\")",
+          "op": "drop-not",
+          "original": "            raise ValueError(\"'response_file_prefix' must not be empty.\")"
+        },
+        {
+          "file": "src/click/core.py",
+          "id": "m030",
+          "line": 1425,
+          "mutated": "                            path=path, reason=e.strerror and str(e)",
+          "op": "or->and",
+          "original": "                            path=path, reason=e.strerror or str(e)"
+        }
+      ],
+      "task": "click-response-files"
+    }
+  ]
+}

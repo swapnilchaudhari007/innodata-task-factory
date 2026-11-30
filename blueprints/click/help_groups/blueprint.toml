@@ -1,0 +1,8 @@
+id = "help_groups"
+title = "Grouped option sections in --help output"
+category = "help-rendering"
+extension_point = "click.core.Command.format_options / click.core.Option"
+behaviour = "Options declare a help_group and --help renders one titled section per group after the default Options section."
+touched_symbols = ["click.core.Option.__init__", "click.core.Command.format_options"]
+must_not_exist = ["help_group"]
+difficulty = "easy-medium"

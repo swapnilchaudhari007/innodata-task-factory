@@ -1,0 +1,48 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "innodata/click-response-files"
+version = "1.0.0"
+description = "Response-file argument expansion (@args.txt)"
+authors = []
+keywords = ["click", "python", "feature-development", "argv-preprocessing"]
+
+[metadata]
+repo = "pallets/click"
+repo_url = "https://github.com/pallets/click.git"
+base_commit = "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+base_ref = "8.5.1"
+language = "python"
+test_runner = "pytest"
+repo_license = "BSD-3-Clause"
+task_license = "BSD-3-Clause"
+task_type = "feature"
+category = "argv-preprocessing"
+extension_point = "click.core.Command.parse_args"
+behaviour = "Expands prefixed file references into arguments before parsing, with comments, nesting relative to the including file, cycle detection and '--' termination."
+difficulty = "hard"
+touched_symbols = ["click.core.Command.__init__", "click.core.Command.expand_response_files.expand", "click.core.Command.parse_args"]
+fail_to_pass_count = 16
+pass_to_pass_count = 2434
+generator = "taskfactory"
+
+[verifier]
+timeout_sec = 900.0
+environment_mode = "shared"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 1200.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

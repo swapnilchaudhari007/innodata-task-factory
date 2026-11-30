@@ -1,0 +1,145 @@
+{
+  "all_valid": true,
+  "tasks": [
+    {
+      "nop": {
+        "agent": "nop",
+        "command": "harbor run -p /home/claude/innodata-task-factory/tasks/click-aliases -a nop -k 1 -o /home/claude/innodata-task-factory/evidence/harbor/click-aliases/nop --no-delete -y",
+        "expected": 0.0,
+        "f2p_passed": 0,
+        "f2p_total": 18,
+        "p2p_failed": 0,
+        "p2p_total": 2434,
+        "pass": true,
+        "reward": 0.0,
+        "trial_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-aliases/nop/2026-11-30__12-41-42/click-aliases__VttTFQB"
+      },
+      "oracle": {
+        "agent": "oracle",
+        "command": "harbor run -p /home/claude/innodata-task-factory/tasks/click-aliases -a oracle -k 1 -o /home/claude/innodata-task-factory/evidence/harbor/click-aliases/oracle --no-delete -y",
+        "expected": 1.0,
+        "f2p_passed": 18,
+        "f2p_total": 18,
+        "p2p_failed": 0,
+        "p2p_total": 2434,
+        "pass": true,
+        "reward": 1.0,
+        "trial_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-aliases/oracle/2026-11-30__12-42-06/click-aliases__JD32Ytp"
+      },
+      "task": "click-aliases",
+      "valid": true
+    },
+    {
+      "nop": {
+        "agent": "nop",
+        "command": "harbor run -p /home/claude/innodata-task-factory/tasks/click-conflicts -a nop -k 1 -o /home/claude/innodata-task-factory/evidence/harbor/click-conflicts/nop --no-delete -y",
+        "expected": 0.0,
+        "f2p_passed": 0,
+        "f2p_total": 15,
+        "p2p_failed": 0,
+        "p2p_total": 2434,
+        "pass": true,
+        "reward": 0.0,
+        "trial_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-conflicts/nop/2026-11-30__12-42-30/click-conflicts__sekuWZ8"
+      },
+      "oracle": {
+        "agent": "oracle",
+        "command": "harbor run -p /home/claude/innodata-task-factory/tasks/click-conflicts -a oracle -k 1 -o /home/claude/innodata-task-factory/evidence/harbor/click-conflicts/oracle --no-delete -y",
+        "expected": 1.0,
+        "f2p_passed": 15,
+        "f2p_total": 15,
+        "p2p_failed": 0,
+        "p2p_total": 2434,
+        "pass": true,
+        "reward": 1.0,
+        "trial_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-conflicts/oracle/2026-11-30__12-42-55/click-conflicts__R3YWgRh"
+      },
+      "task": "click-conflicts",
+      "valid": true
+    },
+    {
+      "nop": {
+        "agent": "nop",
+        "command": "harbor run -p /home/claude/innodata-task-factory/tasks/click-duration -a nop -k 1 -o /home/claude/innodata-task-factory/evidence/harbor/click-duration/nop --no-delete -y",
+        "expected": 0.0,
+        "f2p_passed": 0,
+        "f2p_total": 31,
+        "p2p_failed": 0,
+        "p2p_total": 2434,
+        "pass": true,
+        "reward": 0.0,
+        "trial_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-duration/nop/2026-11-30__12-43-19/click-duration__aoGVG9t"
+      },
+      "oracle": {
+        "agent": "oracle",
+        "command": "harbor run -p /home/claude/innodata-task-factory/tasks/click-duration -a oracle -k 1 -o /home/claude/innodata-task-factory/evidence/harbor/click-duration/oracle --no-delete -y",
+        "expected": 1.0,
+        "f2p_passed": 31,
+        "f2p_total": 31,
+        "p2p_failed": 0,
+        "p2p_total": 2434,
+        "pass": true,
+        "reward": 1.0,
+        "trial_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-duration/oracle/2026-11-30__12-43-42/click-duration__t4wp5Nk"
+      },
+      "task": "click-duration",
+      "valid": true
+    },
+    {
+      "nop": {
+        "agent": "nop",
+        "command": "harbor run -p /home/claude/innodata-task-factory/tasks/click-help-groups -a nop -k 1 -o /home/claude/innodata-task-factory/evidence/harbor/click-help-groups/nop --no-delete -y",
+        "expected": 0.0,
+        "f2p_passed": 0,
+        "f2p_total": 11,
+        "p2p_failed": 0,
+        "p2p_total": 2435,
+        "pass": true,
+        "reward": 0.0,
+        "trial_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-help-groups/nop/2026-11-30__12-44-06/click-help-groups__cUW96PQ"
+      },
+      "oracle": {
+        "agent": "oracle",
+        "command": "harbor run -p /home/claude/innodata-task-factory/tasks/click-help-groups -a oracle -k 1 -o /home/claude/innodata-task-factory/evidence/harbor/click-help-groups/oracle --no-delete -y",
+        "expected": 1.0,
+        "f2p_passed": 11,
+        "f2p_total": 11,
+        "p2p_failed": 0,
+        "p2p_total": 2435,
+        "pass": true,
+        "reward": 1.0,
+        "trial_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-help-groups/oracle/2026-11-30__12-44-30/click-help-groups__uhrozEs"
+      },
+      "task": "click-help-groups",
+      "valid": true
+    },
+    {
+      "nop": {
+        "agent": "nop",
+        "command": "harbor run -p /home/claude/innodata-task-factory/tasks/click-response-files -a nop -k 1 -o /home/claude/innodata-task-factory/evidence/harbor/click-response-files/nop --no-delete -y",
+        "expected": 0.0,
+        "f2p_passed": 0,
+        "f2p_total": 16,
+        "p2p_failed": 0,
+        "p2p_total": 2434,
+        "pass": true,
+        "reward": 0.0,
+        "trial_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-response-files/nop/2026-11-30__12-44-53/click-response-files__FyUCq88"
+      },
+      "oracle": {
+        "agent": "oracle",
+        "command": "harbor run -p /home/claude/innodata-task-factory/tasks/click-response-files -a oracle -k 1 -o /home/claude/innodata-task-factory/evidence/harbor/click-response-files/oracle --no-delete -y",
+        "expected": 1.0,
+        "f2p_passed": 16,
+        "f2p_total": 16,
+        "p2p_failed": 0,
+        "p2p_total": 2434,
+        "pass": true,
+        "reward": 1.0,
+        "trial_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-response-files/oracle/2026-11-30__12-45-16/click-response-files__5VZ2Y4K"
+      },
+      "task": "click-response-files",
+      "valid": true
+    }
+  ]
+}

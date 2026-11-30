@@ -1,0 +1,15 @@
+{
+    "task": {
+        "path": "/home/claude/innodata-task-factory/tasks/click-duration"
+    },
+    "trial_name": "click-duration__aoGVG9t",
+    "trials_dir": "/home/claude/innodata-task-factory/evidence/harbor/click-duration/nop/2026-11-30__12-43-19",
+    "agent": {
+        "name": "nop"
+    },
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "f67dd7a6-4e49-4638-8307-7cba058f24a2"
+}
